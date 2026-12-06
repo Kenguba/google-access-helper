@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  body { margin: 0; width: 280px; color: #345; font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Microsoft YaHei", Arial, sans-serif; font-size: 10pt; }
+  #about { padding: 12px 18px; }
+  .header { display: flex; align-items: center; margin-bottom: 8px; }
+  .header img { margin-right: 10px; }
+  .title { font-size: 19px; margin: 0; }
+  .sub { font-size: 12px; color: #789; margin: 2px 0 0; }
+  #coreStatus { margin: 10px 0; font-size: 13px; }
+  .ok { color: #1a9e4b; }
+  .bad { color: #d33; }
+  button { width: 100%; padding: 8px 0; font-size: 14px; border: 0; border-radius: 6px; background: #4285f4; color: #fff; cursor: pointer; }
+  button.off { background: #888; }
+  .links { margin-top: 10px; font-size: 13px; }
+  .links a { color: #4285f4; text-decoration: none; margin-right: 12px; }
+  .footer { margin-top: 10px; padding-top: 6px; border-top: solid 1px #eef; color: #789; font-size: 11px; text-align: center; }
+</style>
+</head>
+<body>
+<div id="about">
+  <div class="header">
+    <img src="icons/icon-128.png" width="52">
+    <div>
+      <p class="title">谷歌访问助手</p>
+      <p class="sub">修复版 v3.0.0 · 只有 Google 走代理</p>
+    </div>
+  </div>
+  <div id="coreStatus">正在检测本地核心…</div>
+  <button id="toggle">暂停</button>
+  <div class="links">
+    <a target="_blank" href="https://www.google.com">谷歌搜索</a>
+    <a target="_blank" href="https://chrome.google.com/webstore/category/extensions?hl=zh-CN">谷歌商店</a>
+    <a target="_blank" href="https://mail.google.com">Gmail</a>
+  </div>
+  <div class="footer">节点来自你自己的订阅 · 不连第三方服务器</div>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+allow-lan: false
+external-controller: 127.0.0.1:9090
+ipv6: false
+log-level: info
+mixed-port: 7890
+mode: rule
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 把你的节点填在这里
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 你的公钥
+    short-id: 你的short-id
+  server: example.com
+  servername: example.com
+  tls: true
+  type: vless
+  uuid: 你的UUID
+proxy-groups:
+- name: 节点选择
+  proxies:
+  - 自动选择
+  - 把你的节点填在这里
+  type: select
+- interval: 300
+  name: 自动选择
+  proxies:
+  - 把你的节点填在这里
+  tolerance: 80
+  type: url-test
+  url: https://www.google.com/generate_204
+rules:
+- MATCH,节点选择
