@@ -15,23 +15,9 @@
 
 节点用你自己的：把你的节点填进 `core/config.yaml`（模板是 `core/config.example.yaml`）再运行安装脚本；包里已有 `core/config.yaml` 时脚本直接用它。卸载运行 [uninstall.bat](https://github.com/Kenguba/google-access-helper/blob/master/google-access-helper-3.0.1/uninstall.bat)（Windows）或 [uninstall.sh](https://github.com/Kenguba/google-access-helper/blob/master/google-access-helper-3.0.1/uninstall.sh)（macOS / Linux）。
 
-## 安装说明
+## 发布资源
 
-由于新版本Chrome已禁止安装第三方应用，且本软件无法上传至[Chrome网上应用店](https://chrome.google.com/webstore)，因此只能通过以下方法在开发者模式下运行：
-
-1. 克隆仓库: [点击下载](https://codeload.github.com/Kenguba/google-access-helper/zip/refs/heads/master) 下载完文件后后解压
-2. 解压后根目录下可用的文件
-```
-├── google-access-helper-3.0.1
-├── README.md
-```
-+ 可用的文件有
-    + ` google-access-helper-3.0.1` 文件
-    + ` google-access-helper-3.0.1` 目录
-
-3. 打开Chrome扩展程序管理器 `chrome://extensions`
-4. 勾选 `开发者模式`
-5. 点击 `加载已解压的扩展程序`，选择 `步骤2` 所提到的`文件或目录`(挑选一个就行)拖进扩展管理器即可
-
-## 使用说明
-- 直接对js文件修改删除保留使用功能，本软件已精简
+- [v3.0.1 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.1) · [google-access-helper-3.0.1.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.1/google-access-helper-3.0.1.crx)（17,834 B，最新版）
+- [v3.0.0 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.0) · [google-access-helper-3.0.0.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.0/google-access-helper-3.0.0.crx)（17,260 B）
+- [v2.3.0 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v2.3.0) · [google-access-helper-2.3.0.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v2.3.0/google-access-helper-2.3.0.crx)（108,301 B，历史版本，原版下发服务器已失效）· [google-access-helper-2.3.0.zip 直下](https://github.com/Kenguba/google-access-helper/releases/download/v2.3.0/google-access-helper-2.3.0.zip)（51,869 B）
+- [全部发布](https://github.com/Kenguba/google-access-helper/releases)
