@@ -11,7 +11,7 @@
 - Windows：双击 `install.bat`
 - macOS / Linux：终端运行 `sh install.sh`
 
-安装脚本会自动：按你的系统和芯片下载对应版 mihomo 核心、装到固定文件夹、设置开机自启（隐藏运行）、马上启动核心。装完只剩一步手动：Chrome 打开 `chrome://extensions`，开开发者模式，点「加载已解压的扩展程序」选安装文件夹里的 `extension`（Chrome 不许任何程序替你静默装扩展，这一步只能点一次）。以后每次开机什么都不用做，直接打开 Google。
+安装脚本会自动：按你的系统和芯片下载对应版 mihomo 核心、装到固定文件夹、设置开机自启（隐藏运行）、马上启动核心。装完只剩一步手动：Chrome 打开 [chrome://extensions](chrome://extensions)，开开发者模式，点「加载已解压的扩展程序」选安装文件夹里的 `extension`（Chrome 不许任何程序替你静默装扩展，这一步只能点一次）。以后每次开机什么都不用做，直接打开 Google。
 
 节点用你自己的：把你的节点填进 `core/config.yaml`（模板是 `core/config.example.yaml`）再运行安装脚本；包里已有 `core/config.yaml` 时脚本直接用它。卸载运行 `uninstall.bat`（Windows）或 `uninstall.sh`（macOS / Linux）。
 
@@ -29,7 +29,7 @@
     + ` google-access-helper-3.0.1` 文件
     + ` google-access-helper-3.0.1` 目录
 
-3. 打开Chrome扩展程序管理器 `chrome://extensions`
+3. 打开Chrome扩展程序管理器 [chrome://extensions](chrome://extensions)
 4. 勾选 `开发者模式`
 5. 点击 `加载已解压的扩展程序`，选择 `步骤2` 所提到的`文件或目录`(挑选一个就行)拖进扩展管理器即可
 
