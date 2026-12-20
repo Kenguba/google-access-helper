@@ -4,7 +4,7 @@
 
 **本软件可永久免费使用！**
 
-## 傻瓜式安装（Windows / macOS / Linux 都可以）
+## 安装说明（傻瓜式，Windows / macOS / Linux 都可以）
 
 下载解压后，进 [google-access-helper-3.0.1](https://github.com/Kenguba/google-access-helper/tree/master/google-access-helper-3.0.1) 文件夹：
 
