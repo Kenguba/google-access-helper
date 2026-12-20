@@ -9,6 +9,7 @@
 - [v3.0.1 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.1) · [google-access-helper-3.0.1.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.1/google-access-helper-3.0.1.crx)（17,834 B，最新版）
 - [v3.0.0 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.0) · [google-access-helper-3.0.0.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.0/google-access-helper-3.0.0.crx)（17,260 B）
 - [全部发布](https://github.com/Kenguba/google-access-helper/releases)
+- 注意：crx 单独下载不能用，它只是扩展，真正跑流量的是核心，必须下载下面的仓库整包，里面有安装脚本和核心配置
 - [仓库整包下载](https://codeload.github.com/Kenguba/google-access-helper/zip/refs/heads/master)（含傻瓜式安装脚本，Windows / macOS / Linux 都可以）
 
 ## 安装说明（傻瓜式，Windows / macOS / Linux 都可以）
