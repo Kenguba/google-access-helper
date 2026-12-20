@@ -19,5 +19,4 @@
 
 - [v3.0.1 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.1) · [google-access-helper-3.0.1.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.1/google-access-helper-3.0.1.crx)（17,834 B，最新版）
 - [v3.0.0 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.0) · [google-access-helper-3.0.0.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.0/google-access-helper-3.0.0.crx)（17,260 B）
-- [v2.3.0 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v2.3.0) · [google-access-helper-2.3.0.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v2.3.0/google-access-helper-2.3.0.crx)（108,301 B，历史版本，原版下发服务器已失效）· [google-access-helper-2.3.0.zip 直下](https://github.com/Kenguba/google-access-helper/releases/download/v2.3.0/google-access-helper-2.3.0.zip)（51,869 B）
 - [全部发布](https://github.com/Kenguba/google-access-helper/releases)
