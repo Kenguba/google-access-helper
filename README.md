@@ -11,15 +11,12 @@
 1. 克隆仓库: [点击下载](https://codeload.github.com/KimGuBa/google-access-helper/zip/master) 下载完文件后后解压
 2. 解压后根目录下可用的文件
 ```
-├── google-access-helper-2.3.0
-├── google-access-helper-2.3.0.crx
-├── igg_install_iGuge引导安装包
+├── google-access-helper-3.0.1
 ├── README.md
 ```
 + 可用的文件有
-    + `google-access-helper-2.3.0.crx` 文件
-    + `google-access-helper-2.3.0` 目录
-    + `igg_install_iGuge引导安装包` 目录
+    + ` google-access-helper-3.0.1` 文件
+    + ` google-access-helper-3.0.1` 目录
 
 3. 打开Chrome扩展程序管理器 `chrome://extensions`
 4. 勾选 `开发者模式`
