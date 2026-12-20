@@ -8,12 +8,16 @@ v3.0.1 修复：v3.0.0 的 PAC 规则里有一行中文注释，Chrome 要求 pa
 - 本地核心用 mihomo（Clash Meta 内核），节点用你自己的订阅或自建节点，不连任何第三方下发服务器
 - 砍掉远程拉配置、上报网址、48 小时过期
 
-## 使用
-Chrome 打开 chrome://extensions，开开发者模式，「加载已解压的扩展程序」选 extension 文件夹；也可以把 谷歌访问助手修复版.crx 拖进扩展页安装（被 Chrome 拦截时用前一种）
+## 傻瓜式安装（Windows / macOS / Linux）
+- Windows：双击 install.bat
+- macOS / Linux：终端运行 sh install.sh
+脚本自动下载对应系统和芯片的 mihomo 核心、装到固定文件夹、设开机自启并马上启动；最后手动一步：Chrome 打开 chrome://extensions，开开发者模式，「加载已解压的扩展程序」选安装文件夹里的 extension。以后开机什么都不用做。节点填 core/config.yaml（模板 core/config.example.yaml），已有 config.yaml 时直接用。卸载：uninstall.bat / uninstall.sh
 
 ## 文件
 
 - extension/ 扩展本体（MV3）
 - 谷歌访问助手修复版.crx 签名好的扩展包
 - core/config.example.yaml 核心配置模板（不含任何真实节点）
-- 启动核心.bat 一键启动本地核心
+- install.bat / install.sh 傻瓜式安装（Windows / macOS / Linux，自动下核心、开机自启）
+- uninstall.bat / uninstall.sh 卸载
+- 启动核心.bat 手动启动本地核心（傻瓜式装完后不用它）
