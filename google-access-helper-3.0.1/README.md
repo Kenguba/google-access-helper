@@ -9,11 +9,7 @@ v3.0.1 修复：v3.0.0 的 PAC 规则里有一行中文注释，Chrome 要求 pa
 - 砍掉远程拉配置、上报网址、48 小时过期
 
 ## 使用
-
-1. 把 mihomo（Clash Meta）的 Windows 程序 mihomo.exe 放进 core 文件夹（官方发布页下载 windows-amd64 版）
-2. 把 core/config.example.yaml 改名为 config.yaml，填上你自己的节点（或用订阅转换出的 mihomo 配置）
-3. 双击「启动核心.bat」，窗口保持开着
-4. Chrome 打开 chrome://extensions，开开发者模式，「加载已解压的扩展程序」选 extension 文件夹；也可以把 谷歌访问助手修复版.crx 拖进扩展页安装（被 Chrome 拦截时用前一种）
+Chrome 打开 chrome://extensions，开开发者模式，「加载已解压的扩展程序」选 extension 文件夹；也可以把 谷歌访问助手修复版.crx 拖进扩展页安装（被 Chrome 拦截时用前一种）
 
 ## 文件
 
