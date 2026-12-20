@@ -4,6 +4,8 @@
 
 **本软件可永久免费使用！**
 
+这里是配置版：教你把自己的节点填进去配置好再用，仓库里不含任何人的节点。已经配置好、拿来就能用的完整包不公开发布，只自己用。
+
 ## 发布资源
 
 - [v3.0.1 发布页](https://github.com/Kenguba/google-access-helper/releases/tag/v3.0.1) · [google-access-helper-3.0.1.crx 直下](https://github.com/Kenguba/google-access-helper/releases/download/v3.0.1/google-access-helper-3.0.1.crx)（17,834 B，最新版）
