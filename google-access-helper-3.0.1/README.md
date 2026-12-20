@@ -11,7 +11,7 @@ v3.0.1 修复：v3.0.0 的 PAC 规则里有一行中文注释，Chrome 要求 pa
 ## 傻瓜式安装（Windows / macOS / Linux）
 - Windows：双击 install.bat
 - macOS / Linux：终端运行 sh install.sh
-脚本自动下载对应系统和芯片的 mihomo 核心、装到固定文件夹、设开机自启并马上启动；最后手动一步：Chrome 打开 chrome://extensions，开开发者模式，「加载已解压的扩展程序」选安装文件夹里的 extension。以后开机什么都不用做。节点填 core/config.yaml（模板 core/config.example.yaml），已有 config.yaml 时直接用。卸载：uninstall.bat / uninstall.sh
+脚本自动下载对应系统和芯片的 mihomo 核心、装到固定文件夹、设开机自启并马上启动；最后手动一步：Chrome 打开 [chrome://extensions](chrome://extensions)，开开发者模式，「加载已解压的扩展程序」选安装文件夹里的 extension。以后开机什么都不用做。节点填 core/config.yaml（模板 core/config.example.yaml），已有 config.yaml 时直接用。卸载：uninstall.bat / uninstall.sh
 
 ## 文件
 
